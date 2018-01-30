@@ -3,3 +3,5 @@
 - Festival app die herbruikbaar is voor andere festivals
 - Web applicatie/website (voor meerdere type telefoons bereikbaar + HTML/CSS onderdeel van de opleiding)
 - Vrijdagochtend om 8.30 vaststellen van de must-have requirements en vervolgafspraken maken
+
+- Requirements aanvullen, zie comment in issue #32
