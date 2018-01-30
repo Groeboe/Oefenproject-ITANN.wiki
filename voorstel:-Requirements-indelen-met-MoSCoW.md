@@ -1,6 +1,6 @@
 Onze requirement-issues zijn nu gewoon zo in de issuelijst gegooid. Rijp en groen doorelkaar. Dat mag natuurlijk in de brainstormfase, maar het lijkt me goed om er enige prioritering in aan te brengen. Dit is een methode waar ik zelf wel wat ervaring mee heb (bron Wikipedia):
 
-===================================================================================
+=======================================================================
 
 MoSCoW-methode
 De MoSCoW-methode is een wijze van prioriteiten stellen in onder meer de software engineering. De eisen aan het resultaat van een project worden ermee ingedeeld. Het is een afkorting, waarvan de letters staan voor:[1]
@@ -15,6 +15,6 @@ Een project wordt als gefaald gezien wanneer niet alle must-have eisen in het ei
 
 De methode is populair in de Dynamic Systems Development Method en Rapid application development, en wordt ook vaak toegepast bij het prioriteren van verandervoorstellen met betrekking tot bedrijfsprocessen.
 
-===============================================================================================
+=====================================================================
 
 N.B. Ik ken ook de indeling Must-have, Should-have en Nice-to-have. Wellicht bekt dat wat lekkerder. 
