@@ -5,3 +5,13 @@
 - Vrijdagochtend om 8.30 vaststellen van de must-have requirements en vervolgafspraken maken
 
 - Requirements aanvullen, zie comment in issue [#32](https://github.com/Groeboe/Oefenproject-ITANN/issues/32)
+
+2-2-2018
+- Rene maakt format voor user-stories
+- iedereen maakt per must-have-issue een user-story (naar het format van Rene)
+- Tom maakt een voorzet (wiki) voor een algemene omschrijving van de app
+- iedereen maakt voor zijn eigen user-stories een overzicht van de bijbehorende objecten (in een wiki)
+- in skype-afspraak objecten vaststellen
+- Marike maakt een aantal wiki's
+- deadline deze week
+- volgende week vrijdag weer gettogether (om diagram te maken), details in de whatsapp.
