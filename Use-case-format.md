@@ -1,21 +1,21 @@
-* Naam van de change
+Naam van de change
 
-_Geef een korte en bondige beschrijving._
-
-
-* Reden van de change
-
-_o Change is nodig omdat: ......................._
-
-_o Implicaties van niet doorvoeren van de change zijn: .........._
+* _Geef een korte en bondige beschrijving._
 
 
+Reden van de change
 
-* User story
+* _Change is nodig omdat: ......................._
 
-_Als ... , wil ik ... , met als doel ..._
+* _Implicaties van niet doorvoeren van de change zijn: .........._
 
-_Bijvoorbeeld: Als Noorderzon webapp gebruiker, wil ik een profiel kunnen aanmaken, met als doel herkend te worden door medegebruikers_
+
+
+User story
+
+* _Als ... , wil ik ... , met als doel ..._
+
+* _Bijvoorbeeld: Als Noorderzon webapp gebruiker, wil ik een profiel kunnen aanmaken, met als doel herkend te worden door medegebruikers_
 
 
 
