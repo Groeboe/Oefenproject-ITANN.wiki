@@ -2,10 +2,12 @@
 
 _Geef een korte en bondige beschrijving._
 
-* Reden van de change
-_Change is nodig omdat: ......................._
 
-Implicaties van niet doorvoeren van de change zijn: ..........
+* Reden van de change
+
+_o Change is nodig omdat: ......................._
+_o Implicaties van niet doorvoeren van de change zijn: .........._
+
 
 * User story
 _Als ... , wil ik ... , met als doel ..._
