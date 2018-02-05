@@ -19,22 +19,24 @@ User story
 
 
 
-* Eisen: Waar moet het (sowieso) aan voldoen?
+Eisen: Waar moet het (sowieso) aan voldoen?
 
-**Functioneel:**
+1. Functioneel:
 
-o ...
-o ...
+* o ...
 
-**Technisch:**
+* o ...
 
-o ...
-o ...
+2. Technisch:
+
+* o ...
+
+* o ...
 
 
 
-* Out of scope
+Out of scope
 
-_Deze dingen gaan we niet doen_
+* _Deze dingen gaan we niet doen_
 
-* Relevante links & screenshots
+Relevante links & screenshots
