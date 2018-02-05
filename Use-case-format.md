@@ -30,8 +30,6 @@
 
 
 ***
-_**Opmerkingen**_
-
 _Later eventueel toe te voegen voor wijzigingen/refactoring/nieuwe features:_
 
 _**Reden van de change**_
