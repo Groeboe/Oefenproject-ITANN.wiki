@@ -1,11 +1,3 @@
-**Reden van de change**
-
-* _Change is nodig omdat: ......................._
-
-* _Implicaties van niet doorvoeren van de change zijn: .........._
-
-
-
 **User story**
 
 * _Als ... , wil ik ... , met als doel ..._
@@ -31,3 +23,16 @@
 * ...
 
 * ...
+
+
+
+***
+**Opmerkingen**
+
+Later eventueel toe te voegen voor wijzigingen/refactoring/nieuwe features:
+
+**Reden van de change**
+
+* _Change is nodig omdat: ......................._
+
+* _Implicaties van niet doorvoeren van de change zijn: .........._
