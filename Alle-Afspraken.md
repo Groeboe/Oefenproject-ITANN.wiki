@@ -1,3 +1,4 @@
+30-10-2018
 - Marike vragen naar haar leerdoel/ doel van het project
 - Niet te lang blijven hangen in de voorbereidingen/requirements. Dit proces herhaalt zich regelmatig
 - Festival app die herbruikbaar is voor andere festivals
