@@ -30,12 +30,12 @@
 
 
 ***
-**Opmerkingen**
+_**Opmerkingen**_
 
-Later eventueel toe te voegen voor wijzigingen/refactoring/nieuwe features:
+_Later eventueel toe te voegen voor wijzigingen/refactoring/nieuwe features:_
 
-**Reden van de change**
+_**Reden van de change**_
 
-* _Change is nodig omdat: ......................._
+_* _Change is nodig omdat: .......................__
 
-* _Implicaties van niet doorvoeren van de change zijn: .........._
+_* _Implicaties van niet doorvoeren van de change zijn: ..........__
