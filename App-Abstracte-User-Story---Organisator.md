@@ -1,0 +1,3 @@
+(n.t.b. of dit er nog bij komt:)[Abstracte User Story = Organisator]
+
+Als organisator van het Noorderzon festival wil ik live op desktop kunnen zien wie het festival leuk vinden en wat er op elk moment speelt omtrent het festival. Ook wil ik op basis van gegevens kunnen zien wat de verwachte drukte per avond is en in hoeverre programma onderdelen geboekt zijn. De app is voor de organisatie bovendien het kanaal om alle gebruikers te informeren over o.a. calamiteiten. Na het festival wil ik als organisator een totaal overzicht van alle exposanten en hun totalen: aantal likes, alle reviews, de verkochte bonnen/kaartjes.
