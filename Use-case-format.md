@@ -1,9 +1,9 @@
-Naam van de change
+**Naam van de change**
 
 * _Geef een korte en bondige beschrijving._
 
 
-Reden van de change
+**Reden van de change**
 
 * _Change is nodig omdat: ......................._
 
@@ -11,7 +11,7 @@ Reden van de change
 
 
 
-User story
+**User story**
 
 * _Als ... , wil ik ... , met als doel ..._
 
@@ -19,15 +19,7 @@ User story
 
 
 
-Eisen: Waar moet het (sowieso) aan voldoen?
-
-1. Functioneel:
-
-* o ...
-
-* o ...
-
-2. Technisch:
+**Eisen: Waar moet het (sowieso) aan voldoen? _(FURPS)_**
 
 * o ...
 
@@ -35,8 +27,12 @@ Eisen: Waar moet het (sowieso) aan voldoen?
 
 
 
-Out of scope
+**Out of scope**
 
 * _Deze dingen gaan we niet doen_
 
-Relevante links & screenshots
+**Relevante links & screenshots**
+
+* o ...
+
+* o ...
