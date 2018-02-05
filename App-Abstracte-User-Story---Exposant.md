@@ -1,0 +1,2 @@
+[Abstracte User Story = Exposant]
+Als een exposant (programma onderdeel/eettentje) wil ik via m'n mobiel, tablet of desktop mijn aanbod goed onder het voetlicht brengen bij mogelijke bezoekers. Ik wil weten wie mijn aanbod leuk vinden, wie welke kaartjes of bonnen kopen en wat de afnemers van mijn aanbod hebben gevonden. Op basis van gegevens van de bezoekers zou ik extra aanbiedingen of updates kunnen doorgeven via de app. Na het festival wil ik als exposant een overzicht van deze totalen: aantal likes, alle reviews, de verkochte bonnen/kaartjes.
