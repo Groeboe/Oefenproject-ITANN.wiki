@@ -1,2 +1,12 @@
 Iedereen maakt op basis van zijn eigen user-stories een overzicht van de objecten die uit die stories & issues voortvloeien. Schrijf ze hieronder op, met je naam en eventueel met toelichting. Je mag natuurlijk ook altijd commentaar en vragen plaatsen bij objecten van groepsleden. 
 
+- bezoeker (mv)
+- voorstelling (mv)
+- exposant (mv) - weet niet zeker of we onderscheid moeten maken tussen exposant en voorstelling
+- locatie (mv) - of is dat een veld van voorstelling?
+- reservering (mv)
+- bericht (mv)
+- stoelen (mv) - ik bedoel hiermee een te reserveren/gereserveerde plaats bij een voorstelling
+- toegangskaarten (mv) of is dat een reservering met status betaald?
+- review (mv)
+
