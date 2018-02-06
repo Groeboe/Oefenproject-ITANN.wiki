@@ -1,5 +1,9 @@
 
 ***
+**Inleiding**
+
+* _In gewone mensentaal omschrijven om welke functie het gaat en waar het voor dient_
+
 
 **User story**
 
