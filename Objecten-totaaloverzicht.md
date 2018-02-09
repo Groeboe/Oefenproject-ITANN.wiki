@@ -15,9 +15,19 @@ Iedereen maakt op basis van zijn eigen user-stories een overzicht van de objecte
 - account menu (ts #1)
 - festival (ts #1)
 - nieuws update (ts #1)
-- Programma onderdeel
-Programma overzicht
-Interessant programma onderdeel
-Going programma onderdeel
-Mijn programma overzicht
-Kanaal
+- Programma onderdeel (ts #4)
+- Programma overzicht (ts #4)
+- Interessant programma onderdeel (ts #4)
+- Going programma onderdeel (ts #4)
+- Mijn programma overzicht (ts #4)
+- Kanaal (ts #4)
+- Programma onderdeel (ts #15)
+- Programma (ts #15)
+- Locatie (ts #15)
+- Tijd (ts #15)
+- Notificatie (ts #15)
+- Terrein (ts #15)
+- Feed (ts #23)
+- Social Media Kanaal  (ts #23)
+- Comment (ts #23)
+- Nieuwsbericht (ts #23)
