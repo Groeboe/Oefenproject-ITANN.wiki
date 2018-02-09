@@ -9,4 +9,15 @@ Iedereen maakt op basis van zijn eigen user-stories een overzicht van de objecte
 - stoelen (mv) - ik bedoel hiermee een te reserveren/gereserveerde plaats bij een voorstelling
 - toegangskaarten (mv) of is dat een reservering met status betaald?
 - review (mv)
-
+- registrant (ts #1)
+- verificatiebericht (ts #1)
+- moeder app (ts #1)
+- account menu (ts #1)
+- festival (ts #1)
+- nieuws update (ts #1)
+- Programma onderdeel
+Programma overzicht
+Interessant programma onderdeel
+Going programma onderdeel
+Mijn programma overzicht
+Kanaal
