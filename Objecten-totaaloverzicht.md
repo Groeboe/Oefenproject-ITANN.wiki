@@ -1,52 +1,59 @@
 Iedereen maakt op basis van zijn eigen user-stories een overzicht van de objecten die uit die stories & issues voortvloeien. Schrijf ze hieronder op, met je naam en eventueel met toelichting. Je mag natuurlijk ook altijd commentaar en vragen plaatsen bij objecten van groepsleden. 
 
-- bezoeker (mv)
-- voorstelling (mv)
-- exposant (mv) - weet niet zeker of we onderscheid moeten maken tussen exposant en voorstelling
-- locatie (mv) - of is dat een veld van voorstelling?
-- reservering (mv)
-- bericht (mv)
-- stoelen (mv) - ik bedoel hiermee een te reserveren/gereserveerde plaats bij een voorstelling
-- toegangskaarten (mv) of is dat een reservering met status betaald?
-- review (mv)
-- registrant (ts #1)
-- verificatiebericht (ts #1)
-- moeder app (ts #1)
-- account menu (ts #1)
-- festival (ts #1)
-- nieuws update (ts #1)
-- Programma onderdeel (ts #4)
-- Programma overzicht (ts #4)
-- Interessant programma onderdeel (ts #4)
-- Going programma onderdeel (ts #4)
-- Mijn programma overzicht (ts #4)
-- Kanaal (ts #4)
-- Programma onderdeel (ts #15)
-- Programma (ts #15)
-- Locatie (ts #15)
-- Tijd (ts #15)
-- Notificatie (ts #15)
-- Terrein (ts #15)
-- Feed (ts #23)
-- Social Media Kanaal  (ts #23)
-- Comment (ts #23)
-- Nieuwsbericht (ts #23)
+organisatie (gg)
+	Algemene informatie (voor bezoekers & exposant)
 
-- meldingen (gg)
-- organisatie (gg)
-- bezoekers (gg)
-- knop (gg)
-- categorien (gg)
-- invulveld (gg)
-- ontvangstbevestiging (gg)
-- terugkoppeling (gg)
-- Artiesten/Exposanten (gg)
-- Webpagina (gg)
-- gegevens (gg)
-- organisatie (gg)
-- afgeschermd deel van de website(gg)
-- informatie (gg)
-- naam en wachtwoordcombinatie (gg)
-- informatie (gg)
-- kalender (gg)
-- meldbutton (gg)
+
+registrant (ts #1)		
+	bezoeker (mv)
+	verificatiebericht (ts #1)
+	account menu (ts #1)
+
+Exposant (mv) - weet niet zeker of we onderscheid moeten maken tussen exposant en voorstelling	
+	Gegevens (gg)
+	afgeschermd deel van de website(gg)
+	
+
+moeder app (ts #1)
+	registratie formulier
+	Webpagina (gg)
+	
+	
+Programma overzicht (ts #4)
+	blokkenschema (gg/mv/ts)
+
+Gebruiker account 
+	Welkom pagina
+Gebruiker programma overzicht (ts #4)
+	Interessant programma onderdeel (ts #4)
+	Going programma onderdeel (ts #4)
+
+
+Programma onderdeel (ts #4)(mv)
+	stoelen (mv) - ik bedoel hiermee een te reserveren/gereserveerde plaats bij een voorstelling
+	Comment (ts #23)
+	categorien (gg)
+
+reservering (mv)
+	toegangskaarten (mv) of is dat een reservering met status betaald?
+
+locatie (mv) - of is dat een veld van voorstelling?
+Terrein (ts #15)
+
+Tijd (ts #15)
+
+push bericht (mv)
+
+Feed (ts #23)
+	nieuws update van organisatie(ts #1)
+	social media berichten
+
+Externe Kanaal (ts #4)
+
+
+Meldingen naar organisatie (gg)
+	Ontvangstbevestiging (gg)
+	Terugkoppeling (gg)
+
+
+Mailserver
