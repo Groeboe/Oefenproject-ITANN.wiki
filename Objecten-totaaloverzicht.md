@@ -32,21 +32,21 @@ Iedereen maakt op basis van zijn eigen user-stories een overzicht van de objecte
 - Comment (ts #23)
 - Nieuwsbericht (ts #23)
 
-- meldingen
-- organisatie
-- bezoekers
-- knop
-- categorien
-- invulveld
-- ontvangstbevestiging
-- terugkoppeling
-- Artiesten/Exposanten
-- Webpagina
-- gegevens
-- organisatie
-- afgeschermd deel van de website
-- informatie
-- naam en wachtwoordcombinatie
-- informatie
-- kalender
-- meldbutton
+- meldingen (gg)
+- organisatie (gg)
+- bezoekers (gg)
+- knop (gg)
+- categorien (gg)
+- invulveld (gg)
+- ontvangstbevestiging (gg)
+- terugkoppeling (gg)
+- Artiesten/Exposanten (gg)
+- Webpagina (gg)
+- gegevens (gg)
+- organisatie (gg)
+- afgeschermd deel van de website(gg)
+- informatie (gg)
+- naam en wachtwoordcombinatie (gg)
+- informatie (gg)
+- kalender (gg)
+- meldbutton (gg)
