@@ -31,3 +31,12 @@ Iedereen maakt op basis van zijn eigen user-stories een overzicht van de objecte
 - Social Media Kanaal  (ts #23)
 - Comment (ts #23)
 - Nieuwsbericht (ts #23)
+
+meldingen
+organisatie
+bezoekers
+knop
+categorien
+invulveld
+ontvangstbevestiging
+terugkoppeling
